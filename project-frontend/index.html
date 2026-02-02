@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taskify</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Taskify</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Create Task</a></li>
+                <li><a href="view-tasks.html">View Tasks</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Welcome to Taskify</h2>
+            <p>Your personal task management application.</p>
+        </section>
+        <section class="form-input">
+            <form class="form-submit" action="submit">
+                <label for="title">Title</label>
+                <input class="title-input" type="text" id="title" name="title" required placeholder="Enter title...">
+                <label for="description">Description</label>
+                <textarea class="description-input" name="description" id="description" placeholder="Enter description..."></textarea>
+                <input type="submit" value="Submit" id="submit-btn">
+            </form>
+        </section>
+    </main>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
